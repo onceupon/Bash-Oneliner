@@ -1,0 +1,10 @@
+Linux 6.1
+   Linux indented
+	Linux tabbed
+  	Linux mixed space and tab
+LinuxMint 22
+linux lower
+GNU/Linux
+Ubuntu Linux
+    
+
