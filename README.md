@@ -974,6 +974,9 @@ awk '{s+=$1}END{print s/NR}'
 ##### Print field start with string (e.g Linux)
 ```bash
 awk '$1 ~ /^Linux/'
+# or (tested on macOS 27.0.1 / bash 3.2.57):
+grep -E '^[[:space:]]*Linux'
+# plain grep '^Linux' misses indented lines, whereas awk's $1 skips leading whitespace
 ```
 
 ##### Sort a row (e.g. 1 40  35  12  23  --> 1 12    23  35  40)
