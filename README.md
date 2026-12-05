@@ -2095,6 +2095,11 @@ quota -v username
 ##### Display current libraries from the cache
 ```bash
 ldconfig -p
+# reads the library list from /etc/ld.so.cache
+
+# e.g. filter for libc.so.6 (tested on Ubuntu 26.10 aarch64 / bash 5.3.9):
+ldconfig -p | grep libc.so.6
+# 	libc.so.6 (libc6,AArch64) => /usr/lib/aarch64-linux-gnu/libc.so.6
 ```
 
 ##### Print shared library dependencies (e.g. for 'ls')
